@@ -1,0 +1,5 @@
+{
+  "name": "Minimalistic Web Counter App",
+  "description": "A progressive web app (PWA) counter with keyboard and volume key controls. It supports multiple counters, customizable settings like themes, sounds, and vibration, and persists all data locally.",
+  "requestFramePermissions": []
+}
